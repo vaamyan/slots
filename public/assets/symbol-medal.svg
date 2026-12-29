@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="ribbonL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="50%" stop-color="#b91c1c"/>
+      <stop offset="100%" stop-color="#5c0a0a"/>
+    </linearGradient>
+    <linearGradient id="ribbonR" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#dc2626"/>
+      <stop offset="50%" stop-color="#991b1b"/>
+      <stop offset="100%" stop-color="#450707"/>
+    </linearGradient>
+    <linearGradient id="goldBevel" x1="10%" y1="5%" x2="90%" y2="95%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="18%" stop-color="#fef08a"/>
+      <stop offset="48%" stop-color="#f59e0b"/>
+      <stop offset="76%" stop-color="#fde047"/>
+      <stop offset="100%" stop-color="#92400e"/>
+    </linearGradient>
+    <radialGradient id="goldCore" cx="35%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#fffbeb"/>
+      <stop offset="28%" stop-color="#fde047"/>
+      <stop offset="68%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#78350f"/>
+    </radialGradient>
+    <linearGradient id="starShine" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="40%" stop-color="#fef08a"/>
+      <stop offset="80%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#92400e"/>
+    </linearGradient>
+    <filter id="drop" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#140212" flood-opacity="0.78"/>
+    </filter>
+  </defs>
+  <g filter="url(#drop)">
+    <polygon points="154,36 228,36 268,200 210,212" fill="url(#ribbonL)" stroke="#fef08a" stroke-width="5"/>
+    <polygon points="182,36 202,36 240,204 224,207" fill="#fde047"/>
+    <polygon points="358,36 284,36 244,200 302,212" fill="url(#ribbonR)" stroke="#fef08a" stroke-width="5"/>
+    <polygon points="330,36 310,36 272,204 288,207" fill="#fde047"/>
+    <rect x="214" y="176" width="84" height="30" rx="10" fill="url(#goldBevel)" stroke="#78350f" stroke-width="4.5"/>
+    <circle cx="256" cy="322" r="146" fill="url(#goldBevel)" stroke="#78350f" stroke-width="6"/>
+    <circle cx="256" cy="322" r="122" fill="url(#goldCore)" stroke="#fffbeb" stroke-width="3"/>
+    <circle cx="256" cy="322" r="102" fill="none" stroke="#fef08a" stroke-width="3" stroke-dasharray="10 8"/>
+    <polygon points="256,228 283,286 346,294 300,338 312,400 256,369 200,400 212,338 166,294 229,286" fill="url(#starShine)" stroke="#78350f" stroke-width="5" stroke-linejoin="round"/>
+    <ellipse cx="212" cy="244" rx="52" ry="20" transform="rotate(-28 212 244)" fill="#ffffff" opacity="0.42"/>
+  </g>
+</svg>
